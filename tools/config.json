@@ -1,0 +1,33 @@
+{
+ "n": 3852,
+ "name": "Memory Practice Partner",
+ "function": "hands-on cognitive support trainer with progressive exercises and immediate feedback",
+ "palette": "#fda4af",
+ "layout": "dial",
+ "port": 38520,
+ "defaults": [
+  5.0,
+  25.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  125.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"9\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"6\" opacity=\".7\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#fda4af\"/></svg>"
+}
