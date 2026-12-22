@@ -1,0 +1,10 @@
+name: ara3852
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Memory Practice Partner — hands-on cognitive support trainer with progressive exercises and immediate feedback (ARA 3852, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3852:
+    main: src/main.cr
